@@ -1,0 +1,27 @@
+# JavaScript / Node
+node_modules/
+dist/
+build/
+.env
+.env.local
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+*.swp
+
+# IDEs
+.vscode/
+.idea/
+
+# Vercel
+.vercel/
+
+# Artifacts caused by move errors
+backend/
+frontend/
